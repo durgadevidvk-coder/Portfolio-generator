@@ -1,0 +1,365 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #ecfdf5;
+  padding: 30px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+  text-align: center;
+  color: #064e3b;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #065f46;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #10b981;
+  padding-bottom: 5px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #a7f3d0;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: #ffffff;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.3);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+button {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 8px;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #059669;
+}
+
+ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+li {
+  background: #f0fdf4;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #d1fae5;
+}
+
+.project-card {
+  background: #f9fffc;
+  border: 1px solid #a7f3d0;
+  padding: 18px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+.project-card h3 {
+  color: #047857;
+  margin-bottom: 8px;
+}
+
+.project-card p {
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+.project-card a {
+  color: #059669;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.project-card a:hover {
+  text-decoration: underline;
+}
+
+.theme-box {
+  margin-top: 25px;
+}
+
+.preview-btn {
+  float: right;
+  background: #047857;
+}
+
+.preview-btn:hover {
+  background: #065f46;
+}
+
+.remove-btn {
+  background: #dc2626;
+}
+
+.remove-btn:hover {
+  background: #b91c1c;
+}
+
+.add-btn {
+  background: #10b981;
+}
+
+.add-btn:hover {
+  background: #059669;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.skill-card {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  color: #047857;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.modern{
+  background:#ffffff;
+  color:#1f2937;
+}
+
+.modern .hero{
+  background:#d1fae5;
+}
+
+.minimalist{
+  background:#fafafa;
+  color:#444;
+}
+
+.minimalist .hero{
+  background:#f3f4f6;
+}
+
+.creative{
+  background:#ecfdf5;
+  color:#064e3b;
+}
+
+.creative .hero{
+  background:#a7f3d0;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero h2 {
+  border: none;
+  margin-top: 10px;
+}
+
+.hero p {
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap:20px;
+}
+
+.projects-list {
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.footer {
+  margin-top:40px;
+  text-align:center;
+  padding:20px;
+  border-top:2px solid #10b981;
+}
+
+.footer p{
+  margin:8px 0;
+}
+
+
+
+
+/* ---------- Modern Theme ---------- */
+
+.modern .skill-card {
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+}
+
+.modern .project-card {
+  background: #ffffff;
+  border: 1px solid #6ee7b7;
+}
+
+/* ---------- Minimalist Theme ---------- */
+
+.minimalist .skill-card {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  box-shadow: none;
+}
+
+.minimalist .project-card {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  box-shadow: none;
+}
+
+/* ---------- Creative Theme ---------- */
+
+.creative .skill-card {
+  background: #bbf7d0;
+  border: 1px solid #10b981;
+}
+
+.creative .project-card {
+  background: #d1fae5;
+  border: 2px solid #10b981;
+}
+
+
+/* Tablets */
+@media (max-width: 992px) {
+  .container {
+    width: 95%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 768px) {
+
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero h2 {
+    font-size: 20px;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    width: 100%;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  button {
+    margin-right: 0;
+  }
+}
